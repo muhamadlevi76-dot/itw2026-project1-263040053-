@@ -1,6 +1,6 @@
 /*--variable--*/
 :root {
-    --font-heaading: "Bricolage Grotesque", Arial, sans-serif;
+    --font-heading: "Bricolage Grotesque", Arial, sans-serif;
     --font-main: "Public Sans", Arial, sans-serif;
 }
 
@@ -10,9 +10,9 @@
 }
 
 body {
-    margin: 0;
+    margin: 0 auto;
     padding: 0 20px;
-    max-width: 1000px;
+    max-width: 1200px;
     font-family: var(--font-main);
     color: #ece8df;
     background-color: #12141a;
